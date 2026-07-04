@@ -17,8 +17,7 @@ export function HeroSection() {
 
       <div className="mx-auto flex min-h-[430px] max-w-7xl items-center px-4 py-10 sm:min-h-[540px] sm:px-6 sm:py-12 lg:min-h-[600px] lg:px-8">
         <div className="max-w-3xl">
-          <p className="text-sm font-semibold uppercase tracking-normal text-[#6F5FE7]">{t("publicSite.hero.eyebrow")}</p>
-          <h1 className="mt-4 max-w-3xl text-3xl font-semibold leading-tight tracking-normal text-[#111827] sm:text-5xl lg:text-6xl">
+          <h1 className="max-w-3xl text-3xl font-semibold leading-tight tracking-normal text-[#111827] sm:text-5xl lg:text-6xl">
             {t("publicSite.hero.title")}
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-7 text-[#374151] sm:text-lg sm:leading-8">{t("publicSite.hero.subtitle")}</p>
