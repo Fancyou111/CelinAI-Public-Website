@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { publicBaseUrl } from "@/modules/public-site/content";
 
+export const dynamic = "force-static";
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
@@ -12,4 +14,3 @@ export default function robots(): MetadataRoute.Robots {
     host: publicBaseUrl,
   };
 }
-
